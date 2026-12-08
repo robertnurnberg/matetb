@@ -3529,6 +3529,33 @@ inline void Options::fill_exclude_options() {
     excludeAllowingCapture = true;
     excludeAllowingFrom = "g2 g3 c4 e4";
     excludeAllowingTo = "a1 b1 c1 d1 e1";
+  } else if (epd == "1k6/P6p/1K2b3/7P/8/8/8/7N b - -" || // bm #-15
+             epd == "1k6/7p/PK2b3/7P/8/8/8/7N w - -") {  // bm #16
+    excludeFrom = "b6";
+    excludePromotionTo = "rbn";
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
+  } else if (epd == "5N2/2p4p/8/p7/P7/6b1/2K1ppp1/4krrb b - -" || // bm #-15
+             epd == "8/2p4p/6N1/p7/P7/6b1/2K1ppp1/4krrb w - -") { // bm #16
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "e1";
+  } else if (epd == "7n/8/1R6/8/8/2p5/p7/k2K4 b - -" || // bm #-15
+             epd == "7n/8/1R6/8/8/2p5/p7/k3K3 w - -") { // bm #16
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "a2";
+  } else if (epd == "8/8/2N5/1P3P2/5p2/1p3P2/pp1BK3/rk6 b - -" || // bm #-15
+             epd == "8/8/8/1P3P2/1N3p2/1p3P2/pp1BK3/rk6 w - -") { // bm #16
+    excludeFrom = "e2 f3 b5 f5";
+    excludeAllowingCapture = true;
+    excludeAllowingFrom = "b2 b3 f4";
+    excludeAllowingTo = "d1 e1 f1 g1 h1";
+  } else if (epd == "8/8/8/2p5/p7/K7/2r4p/1k2Q3 b - -" || // bm #-15
+             epd == "8/8/8/2p5/p3Q3/K7/2r4p/1k6 w - -") { // bm #16
+    excludeFrom = "a3";
+    excludeAllowingCapture = true;
+    excludeAllowingFrom = "h1 a4";
   } else if (epd == "8/pp6/qp6/rk1P4/bP6/Kp1RP1P1/1P2P3/7B b - -" || // bm #-16
              epd == "8/pp6/qp6/rk1P4/bP6/KpR1P1P1/1P2P3/7B w - -") { // bm #17
     excludeFrom = "b2 e2 a3 e3 g3 b4 d5";
@@ -3618,6 +3645,17 @@ inline void Options::fill_exclude_options() {
              epd == "8/8/8/B7/8/3p4/1K6/1B1k4 w - -") {  // bm #17
     excludeAllowingCapture = true;
     excludeAllowingPromotion = true;
+  } else if (epd == "8/4p3/1p1pP1p1/1P1P2K1/1P1Pp3/BP4P1/p5B1/k7 b - -" || // bm #-16
+             epd == "8/4p3/1p1pP1p1/1P1P4/1P1Pp2K/BP4P1/p5B1/k7 w - -") {  // bm #17
+    excludeFrom = "b3 g3 b4 d4 b5 d5 e6";
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "a2 b6 d6 e7";
+  } else if (epd == "8/8/2p5/8/2Q5/6K1/4r3/5k1b b - -" || // bm #-16
+             epd == "8/8/Q1p5/8/8/6K1/4r3/5k1b w - -") {  // bm #17
+    excludeFrom = "g3";
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
   } else if (epd == "8/p7/8/8/8/3p1b1N/pp1K4/qk6 b - -" ||  // bm #-17
              epd == "8/p7/8/8/8/3p1b2/pp1K1N2/qk6 w - -") { // bm #18
     excludeFrom = "d2";
@@ -3677,6 +3715,12 @@ inline void Options::fill_exclude_options() {
     excludePromotionTo = "qrb";
     excludeAllowingFrom = "a1 b1 c1 g1 a2 b2 c2 a3 b8";
     excludeAllowingTo = "a1 b1 c1 d1 e1 f1 h1";
+  } else if (epd == "8/8/8/p7/b3Q2p/K7/p1r5/rk6 b - -" || // bm #-17
+             epd == "8/8/8/p7/b6p/K2Q4/p1r5/rk6 w - -") { // bm #18
+    excludeFrom = "a3";
+    excludeAllowingCapture = true;
+    excludeAllowingFrom = "a1 h1 a2";
+    excludeAllowingTo = "a1 b1";
   } else if (epd == "7b/1p4p1/bp4P1/1p4P1/kp4PK/1p4P1/1P4P1/8 b - -" || // bm #-18
              epd == "7b/1p4p1/bp4P1/1p4PK/kp4P1/1p4P1/1P4P1/8 w - -") { // bm #19
     excludeFrom = "b2 g2 g3 g4 g5";
@@ -3728,6 +3772,16 @@ inline void Options::fill_exclude_options() {
     excludePromotionTo = "qrb";
     excludeAllowingFrom = "b1 f1 g1 h1 f2 g2 h2 h3 e8";
     excludeAllowingTo = "a1 c1 d1 e1 f1 g1 h1";
+  } else if (epd == "7k/8/5Kp1/1q6/8/8/3p4/7Q b - -" ||        // bm #-15
+             epd == "5k2/8/5Kp1/1q6/8/Q7/3p4/8 b - -" ||       // bm #-15
+             epd == "7k/8/5Kp1/1q6/8/8/3p4/3Q4 w - -" ||       // bm #16
+             epd == "5k2/8/5Kp1/1q6/8/5Q2/3p4/8 w - -" ||      // bm #16
+             epd == "6KB/6P1/6b1/8/6P1/b7/P2k2P1/8 w - -" ||   // bm #-16
+             epd == "6KB/6P1/6b1/8/6P1/8/P2k2P1/2b5 b - -" ||  // bm #17
+             epd == "3K4/1p5p/1p6/8/8/1B2B3/1p6/b1k5 b - -" || // bm #-18
+             epd == "3K4/1p5p/1p6/8/8/1B6/1p6/b1k3B1 w - -") { // bm #19
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
   } else if (epd == "K4bkR/1r4p1/1qb2pn1/3p2NR/7r/7R/1p5n/QRRRRRRR b - -" || // bm #-19
              epd == "K4bk1/1r4p1/1qb2pnR/3p2NR/7r/7R/1p5n/QRRRRRRR w - -") { // bm #20
     excludeFrom = "g5 a8";
@@ -3767,6 +3821,12 @@ inline void Options::fill_exclude_options() {
     excludeToCapturable = true;
     excludeAllowingPromotion = true;
     excludeAllowingFrom = "d2 c3 f3 a4 a5 b5 g5 a6";
+  } else if (epd == "Bn1k4/KPpP4/2Pb4/P5p1/5p2/5P2/8/8 w - -" || // bm #-19
+             epd == "B2k4/KPpP4/n1Pb4/P5p1/5p2/5P2/8/8 b - -") { // bm #20
+    excludeFrom = "c7";
+    excludePromotionTo = "rbn";
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "c6 b7 d7 a8";
   } else if (epd == "6b1/5p2/1p3Bp1/1P3pP1/5P2/pp1B4/pr4PK/k7 b - -" ||   // bm #-18
              epd == "6b1/5p2/1p3Bp1/1P3pP1/5P2/pp1B2K1/pr4P1/k7 w - -" || // bm #19
              epd == "6b1/5p2/1p3Bp1/1P3pP1/5P2/pp1B1K2/pr4P1/k7 b - -" || // bm #-20
@@ -3836,6 +3896,12 @@ inline void Options::fill_exclude_options() {
     excludePromotionTo = "qrb";
     excludeAllowingPromotion = true;
     excludeAllowingFrom = "b2 a3 c3 b4 d4 a5";
+  } else if (epd == "8/8/2p1p3/2p1p3/p7/K7/p1r5/rk5Q b - -" ||  // bm #-22
+             epd == "8/8/2p1p3/2p1p3/p3Q3/K7/p1r5/rk6 w - -") { // bm #23
+    excludeFrom = "a3";
+    excludeAllowingCapture = true;
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "a1 a2 a4";
   } else if (epd == "8/1p5B/7p/2RPP2p/pp1P3P/qp3P2/pk1K4/b7 b - -" ||  // bm #-23
              epd == "8/1p6/7p/2RPP2p/pp1P3P/qp1B1P2/pk1K4/b7 w - -") { // bm #24
     excludeFrom = "f3 d4 h4 d5 e5";
@@ -3901,6 +3967,12 @@ inline void Options::fill_exclude_options() {
     excludeFrom = "d2";
     excludePromotionTo = "rbn";
     excludeAllowingFrom = "a1 b1 a2 b2 d3 d4";
+  } else if (epd == "7k/1p6/1P2p3/1P2P3/4P1p1/6P1/K7/8 b - -" || // bm #-29
+             epd == "7k/1p6/1P2p3/1P2P3/4P1p1/6P1/8/K7 w - -") { // bm #30
+    excludeFrom = "b5 b6";
+    excludePromotionTo = "rbn";
+    excludeAllowingCapture = true;
+    excludeAllowingFrom = "g4 e6 b7";
   } else if (epd == "8/8/8/8/8/4p2k/4P3/6RK b - -" ||               // bm #-7
              epd == "8/8/3K4/1p6/pP1k1p2/P3pP1B/1P2P3/8 b - -" ||   // bm #-7
              epd == "1B6/1R1p4/3p4/3p4/3p4/k2p4/3P4/1K6 b - -" ||   // bm #-7
@@ -3929,6 +4001,12 @@ inline void Options::fill_exclude_options() {
     excludePromotionTo = "rbn";
     excludeAllowingCapture = true;
     excludeAllowingFrom = "h1 g2 c7 e7 g7 f8";
+  } else if (epd == "4N3/B6p/n2p4/rk1P4/p6p/P3Pp1P/3N1P1b/4K3 b - -" || // bm #-30
+             epd == "4N3/B6p/n2p4/rk1P4/p6p/P3Pp1P/3N1P1b/5K2 w - -") { // bm #31
+    excludeFrom = "d2 a3 h3 d5 a7";
+    excludePromotionTo = "qrbn";
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "a4 a5 b5 d6";
   } else if (epd == "5n2/B3K3/2p3p1/4k3/7P/3bNNP1/2Prn1P1/1q6 b - -" ||   // bm #-21
              epd == "5n2/B3K3/2p3p1/4k1N1/7P/3bN1P1/2Prn1P1/1q6 w - -" || // bm #22
              epd == "5n2/B3K3/2p2Np1/4k3/6NP/3b2P1/2Prn1P1/1q6 b - -" ||  // bm #-29
@@ -3944,6 +4022,11 @@ inline void Options::fill_exclude_options() {
     excludeAllowingCapture = true;
     excludeAllowingPromotion = true;
     excludeAllowingFrom = "g1 h1 f2 c4 h4 d5 g8";
+  } else if (epd == "8/8/4p3/p7/rpN1p3/1p6/kbp1N1K1/qbQ5 b - -" || // bm #-31
+             epd == "8/8/4p3/p7/rpN1p3/1p6/kbp1N3/qbQ2K2 w - -") { // bm #32
+    excludeFrom = "c4";
+    excludeAllowingPromotion = true;
+    excludeAllowingFrom = "a1 b1 a2 c2 b3";
   } else if (epd == "8/p1Q5/8/2p5/1p6/8/ppPp2p1/qrbK2kb b - -" || // bm #-32
              epd == "8/p7/8/Q1p5/1p6/8/ppPp2p1/qrbK2kb w - -") {  // bm #33
     excludePromotionTo = "rbn";
@@ -4048,6 +4131,11 @@ inline void Options::fill_exclude_options() {
     excludePromotionTo = "rbn";
     excludeAllowingCapture = true;
     excludeAllowingFrom = "a1 b1 c1 h1 a2 b2 d2 g2";
+  } else if (epd == "8/p7/Qp6/8/6p1/Np3pP1/pp1KpP2/1k6 b - -" ||   // bm #-41
+             epd == "8/p7/Qp6/8/2N3p1/1p3pP1/pp1KpP2/1k6 w - -") { // bm #42
+    excludeFrom = "f2 g3";
+    excludeAllowingFrom = "e1 a2 b2 b3 f3 g4";
+    excludeAllowingTo = "d1 f1 g1 h1";
   } else if (epd == "7k/8/5p2/8/8/8/P2p1pp1/3Kbrrb b - -" || // bm #-42
              epd == "7k/8/5p2/8/8/8/P1Kp1pp1/4brrb w - -") { // bm #43
     if (epd.find(" w ") != std::string::npos)
@@ -4141,6 +4229,11 @@ inline void Options::fill_exclude_options() {
     excludeFrom = "f2 h4 g5 f6";
     excludeAllowingCapture = true;
     excludeAllowingFrom = "g2 f3 f4 f5 g6 f7 h8";
+  } else if (epd == "8/3K4/4NN2/p3p3/rnp1p3/1pk5/bp1n4/qrb1N3 b - -" || // bm #-63
+             epd == "8/8/3KNN2/p3p3/rnp1p3/1pk5/bp1n4/qrb1N3 w - -") {  // bm #64
+    excludeFrom = "e1 e6";
+    excludeAllowingCapture = true;
+    excludeAllowingFrom = "a1 b1 c1 a2 b2 b3 c3 c4";
   } else if (epd == "8/p2K2p1/rp6/1p2p3/brpn4/Rnk5/4p1p1/2B1N1N1 b - -" || // bm #-65
              epd == "2K5/p5p1/rp6/1p2p3/brpn4/Rnk5/4p1p1/2B1N1N1 w - -") { // bm #66
     excludeFrom = "c1 e1 a3";
